@@ -26,8 +26,6 @@ cache/
 
 uploads/
 
-*.sql
-*.mdb
 
 
 sess_*
